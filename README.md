@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Srushti Tanpure
 
-<!--
-**srushti-tanpure/srushti-tanpure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student interested in AI,
+Python and software development.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Java
+- HTML, CSS, JavaScript
+- MySQL and MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Current Learning
+- Agentic AI
+- Machine Learning
+- Natural Language Processing
+
+## Projects
+- Personal Expense Tracking Agent
+- College Connect Application
+
+## Connect
+- LinkedIn: linkedin.com/in/srushti-tanpure
